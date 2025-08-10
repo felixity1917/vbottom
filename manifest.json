@@ -1,5 +1,5 @@
 {
-	"manifest_version": 1,
+	"manifest_version": 3,
 	"name": "vbottom",
 	"version": "1.0",
 	"description": "Makes a certain website more bearable",
