@@ -1,0 +1,29 @@
+{
+	"manifest_version": 1,
+	"name": "vbottom",
+	"version": "1.0",
+	"description": "Makes a certain website more bearable",
+	"permissions": [
+		"storage",
+		"scripting",
+		"activeTab"
+	],
+	"action": {
+		"default_popup": "popup/popup.html",
+		"default_icon": {
+			"16": "icons/icon16.png",
+			"48": "icons/icon48.png",
+			"128": "icons/icon128.png"
+		}
+	},
+	"content_scripts": [
+		{
+			"matches": [
+				"*://vtop.vit.ac.in/*"
+			],
+			"js": [
+				"content/content.js"
+			]
+		}
+	]
+}
