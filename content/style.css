@@ -1,4 +1,95 @@
-body {
-  background-color: #1e1e1e !important;
-  color: #ffffff !important;
+/* !!! AI GENERATED STUB - WILL BE REFACTORED LATER !!! */
+
+:root {
+  color-scheme: dark;
 }
+
+/* Base */
+html, body {
+  background: #1e1e2e !important;
+  color: #cdd6f4 !important;
+}
+
+/* Make all text inherit the light color, but don't break SVG fills */
+*:not(svg):not(svg *):not(img) {
+  color: #cdd6f4 !important;
+  text-shadow: none !important;
+}
+
+/* Common containers */
+main, header, nav, section, article, aside, footer,
+div, span, p, li, ul, ol, table, thead, tbody, tfoot, tr, th, td,
+pre, code, kbd, samp, blockquote, details, summary {
+  background-color: transparent !important;
+  color: #cdd6f4 !important;
+  border-color: #313244 !important;
+}
+
+/* Links & states (keep the same text color as requested) */
+a, a:visited, a:active, a:hover, a:focus {
+  color: #cdd6f4 !important;
+  background-color: transparent !important;
+  text-decoration-color: #cdd6f4 !important;
+}
+
+/* Forms */
+input, select, textarea, button {
+  background-color: #1e1e2e !important;
+  color: #cdd6f4 !important;
+  border-color: #313244 !important;
+  box-shadow: none !important;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #a6adc8 !important;
+}
+
+/* Tables */
+table, th, td {
+  background-color: transparent !important;
+  color: #cdd6f4 !important;
+  border-color: #313244 !important;
+}
+
+/* Cards/panels/modals (common classes) */
+[class*="card"], [class*="panel"], [class*="modal"], [role="dialog"] {
+  background-color: #1e1e2e !important;
+  color: #cdd6f4 !important;
+  border-color: #313244 !important;
+}
+
+/* Buttons: keep subtle hover */
+button, [role="button"], .btn, .button {
+  background-color: #313244 !important;
+  color: #cdd6f4 !important;
+  border-color: #45475a !important;
+}
+button:hover, [role="button"]:hover, .btn:hover, .button:hover {
+  background-color: #45475a !important;
+}
+
+/* Messages/alerts */
+[class*="alert"], [class*="toast"], [class*="notice"] {
+  background-color: #1e1e2e !important;
+  color: #cdd6f4 !important;
+  border-color: #313244 !important;
+}
+
+/* Code blocks */
+pre, code {
+  background-color: #11111b !important;
+  color: #cdd6f4 !important;
+  border-color: #313244 !important;
+}
+
+/* Selections & focus */
+::selection { background: #313244 !important; color: #cdd6f4 !important; }
+:focus { outline-color: #89b4fa !important; }
+
+/* Scrollbars (Chromium/WebKit) */
+*::-webkit-scrollbar { width: 12px; height: 12px; }
+*::-webkit-scrollbar-track { background: #1e1e2e; }
+*::-webkit-scrollbar-thumb { background: #313244; border: 3px solid #1e1e2e; border-radius: 8px; }
+
+/* Scrollbars (Firefox) */
+* { scrollbar-color: #313244 #1e1e2e !important; }
