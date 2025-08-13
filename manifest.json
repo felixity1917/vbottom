@@ -1,8 +1,8 @@
 {
-	"manifest_version": 3,
 	"name": "vbottom",
-	"version": "1.0",
 	"description": "Makes a certain website more bearable",
+	"version": "1.0",
+	"manifest_version": 3,
 	"permissions": [
 		"storage",
 		"scripting",
@@ -12,17 +12,29 @@
 		"default_popup": "popup/popup.html",
 		"default_icon": {
 			"16": "icons/icon16.png",
+			"32": "icons/icon32.png",
 			"48": "icons/icon48.png",
+			"96": "icons/icon96.png",
 			"128": "icons/icon128.png"
 		}
 	},
 	"content_scripts": [
 		{
 			"matches": [
-				"*://vtop.vit.ac.in/*"
+				"https://vtop.vit.ac.in/*"
 			],
 			"js": [
 				"content/content.js"
+			]
+		}
+	],
+	"web_accessible_resources": [
+		{
+			"resources": [
+				"content/style.css"
+			],
+			"matches": [
+				"<all_urls>"
 			]
 		}
 	]
