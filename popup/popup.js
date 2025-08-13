@@ -1,13 +1,18 @@
+const api = typeof browser !== 'undefined' ? browser : chrome;
+
 document.getElementById("toggleBtn").addEventListener("click", () => {
-  chrome.storage.sync.get("enabled", ({ enabled }) => {
-    const newState = !enabled;
-    chrome.storage.sync.set({ enabled: newState });
-    
-    chrome.tabs.query({ active: true, currentWindow: true }, (tabs) => {
-      chrome.tabs.sendMessage(tabs[0].id, {
-        action: "toggle",
-        enabled: newState
-      });
-    });
-  });
+	api.storage.sync.get("enabled", ({ enabled } = {}) => {
+		const newState = !enabled;
+		api.storage.sync.set({ enabled: newState });
+
+		api.tabs.query({ active: true, currentWindow: true }, (tabs) => {
+			const tabId = tabs[0].id;
+
+			api.tabs.sendMessage(tabId, {
+			action: "toggle",
+			enabled: newState
+			});
+		});
+	});
 });
+
